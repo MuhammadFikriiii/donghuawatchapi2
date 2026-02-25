@@ -1,0 +1,186 @@
+﻿[GET] https://anichin.moe/genres/
+{
+  "status": "success",
+  "data": [
+    {
+      "name": "Action",
+      "slug": "action"
+    },
+    {
+      "name": "Actions",
+      "slug": "actions"
+    },
+    {
+      "name": "Adven",
+      "slug": "adven"
+    },
+    {
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "name": "Blood",
+      "slug": "blood"
+    },
+    {
+      "name": "Comedy",
+      "slug": "comedy"
+    },
+    {
+      "name": "Crossdressing",
+      "slug": "crossdressing"
+    },
+    {
+      "name": "Cultivation",
+      "slug": "cultivation"
+    },
+    {
+      "name": "Demons",
+      "slug": "demons"
+    },
+    {
+      "name": "Drama",
+      "slug": "drama"
+    },
+    {
+      "name": "Ecchi",
+      "slug": "ecchi"
+    },
+    {
+      "name": "Fantasy",
+      "slug": "fantasy"
+    },
+    {
+      "name": "Friendship",
+      "slug": "friendship"
+    },
+    {
+      "name": "Game",
+      "slug": "game"
+    },
+    {
+      "name": "Gore",
+      "slug": "gore"
+    },
+    {
+      "name": "Gourmet",
+      "slug": "gourmet"
+    },
+    {
+      "name": "Guoman",
+      "slug": "guoman"
+    },
+    {
+      "name": "Harem",
+      "slug": "harem"
+    },
+    {
+      "name": "Historical",
+      "slug": "historical"
+    },
+    {
+      "name": "Horror",
+      "slug": "horror"
+    },
+    {
+      "name": "Isekai",
+      "slug": "isekai"
+    },
+    {
+      "name": "Life",
+      "slug": "life"
+    },
+    {
+      "name": "Magic",
+      "slug": "magic"
+    },
+    {
+      "name": "Martial Arts",
+      "slug": "martial-arts"
+    },
+    {
+      "name": "Mecha",
+      "slug": "mecha"
+    },
+    {
+      "name": "Military",
+      "slug": "military"
+    },
+    {
+      "name": "Music",
+      "slug": "music"
+    },
+    {
+      "name": "Mystery",
+      "slug": "mystery"
+    },
+    {
+      "name": "Psychological",
+      "slug": "psychological"
+    },
+    {
+      "name": "Reincaranation",
+      "slug": "reincaranation"
+    },
+    {
+      "name": "Reincarnation",
+      "slug": "reincarnation"
+    },
+    {
+      "name": "Romance",
+      "slug": "romance"
+    },
+    {
+      "name": "School",
+      "slug": "school"
+    },
+    {
+      "name": "Sci-fi",
+      "slug": "sci-fi"
+    },
+    {
+      "name": "Shoujo",
+      "slug": "shoujo"
+    },
+    {
+      "name": "Shounen",
+      "slug": "shounen"
+    },
+    {
+      "name": "Slice of Life",
+      "slug": "slice-of-life"
+    },
+    {
+      "name": "Space",
+      "slug": "space"
+    },
+    {
+      "name": "Sports",
+      "slug": "sports"
+    },
+    {
+      "name": "Super Power",
+      "slug": "super-power"
+    },
+    {
+      "name": "Supernatural",
+      "slug": "supernatural"
+    },
+    {
+      "name": "Thriller",
+      "slug": "thriller"
+    },
+    {
+      "name": "Time Travel",
+      "slug": "time-travel"
+    },
+    {
+      "name": "Urban Fantasy",
+      "slug": "urban-fantasy"
+    },
+    {
+      "name": "Youth",
+      "slug": "youth"
+    }
+  ]
+}
